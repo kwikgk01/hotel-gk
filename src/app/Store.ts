@@ -118,6 +118,7 @@ export default class Store {
         monitor.status = RUNNING
       }
     }
+    return false
   }
 
   @action
