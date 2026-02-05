@@ -18,16 +18,7 @@ function isUrl(str) {
 }
 
 // Converts '_-Some Project_Name--' to 'some-project-name'
-function domainify(str) {
-  return (
-    str
-      .toLowerCase()
-      // Replace all _ and spaces with -
-      .replace(/(_| )/g, '-')
-      // Trim - characters
-      .replace(/(^-*|-*$)/g, '')
-  )
-}
+
 
 function getId(cwd) {
   return domainify(path.basename(cwd))
